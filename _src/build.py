@@ -112,11 +112,12 @@ def pub_html(p):
         </div>
       </li>'''
 
-def news_html(i, date, text, badges=(), visible=6):
+def news_html(i, date, text, badges=(), highlight=False, visible=6):
     extra = ' data-extra hidden' if i >= visible else ''
+    cls = "news-item is-highlight" if highlight else "news-item"
     b = "".join(" " + badge_html(x) for x in badges)
     return f'''
-      <li class="news-item"{extra}>
+      <li class="{cls}"{extra}>
         <span class="news-date">{E(date)}</span>
         <span class="news-text">{text}{b}</span>
       </li>'''

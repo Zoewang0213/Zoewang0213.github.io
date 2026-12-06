@@ -30,7 +30,7 @@ PROFILE = {
 # ---------------------------------------------------------------- NEWS
 # (date, html text, badges). Keep newest first. Badge words: Milestone, Paper, Preprint, Award, Press, Talk …
 NEWS = [
-    ("Dec 2026", 'I will be attending <b>NeurIPS 2026</b> in Atlanta from December 9 to 13. Feel free to reach out if you’d like to meet up!', ["Conference"]),
+    ("Dec 2026", 'I will be attending <b>NeurIPS 2026</b> in Atlanta from December 9 to 13. Feel free to reach out if you’d like to meet up!', ["Conference"], True),   # True = highlighted row
     ("Sep 2026", 'Our IEEE VIS 2026 paper “Made to Feel” received the <b>Best Paper Award</b>! 🏆', ["Best Paper · Top 1%"]),
     ("Sep 2026", 'Our EMNLP 2026 paper “Do Vision Language Models Understand Human Engagement in Games?” was selected for an <b>oral presentation</b>. 🎤', ["Oral Presentation · Top 2.6%"]),
     ("Aug 2026", 'Started my Ph.D. in Computer Science at <b>Texas A&amp;M University</b>, advised by <a href="https://www.xiameng.org/">Prof. Meng Xia</a>. Howdy, College Station! 🎉', ["Milestone"]),

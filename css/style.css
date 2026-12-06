@@ -238,6 +238,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .news-text b { font-weight: 500; color: var(--fg); }
 .news-text .badge { vertical-align: 2px; margin-left: 2px; }
 .news-item[hidden] { display: none; }
+/* Highlighted news row (e.g. an upcoming conference) */
+.news-item.is-highlight {
+  margin: 10px -16px; padding: 16px; border-bottom: 0;
+  border-radius: var(--r-md);
+  background: linear-gradient(90deg, rgba(61, 142, 240, 0.14), rgba(61, 142, 240, 0.05));
+  box-shadow: inset 3px 0 0 #3d8ef0;
+}
+.news-item.is-highlight .news-date { color: #2e76e8; font-weight: 600; }
+.news-item.is-highlight .news-text { color: var(--fg); font-weight: 500; }
+.news-item.is-highlight .news-text b { font-weight: 700; color: #1f5fc9; }
 .more-row { display: flex; justify-content: center; padding-top: 20px; }
 .btn-ghost { color: var(--fg-2); }
 .btn-ghost:hover { color: var(--fg); }
