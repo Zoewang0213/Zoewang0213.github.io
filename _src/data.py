@@ -7,7 +7,6 @@ PROFILE = {
     "name": "Ziyi ‘Zoe’ Wang",
     "name_cn": "王子一",
     "role": "Ph.D. student in Computer Science, Texas A&M University",
-    "advisor": {"name": "Prof. Meng Xia", "url": "https://www.xiameng.org/"},
     "email": "ziyiwang@tamu.edu",
     "wechat": "Ziyiwang0213",
     "links": {
@@ -23,7 +22,6 @@ PROFILE = {
         "Prof. Yue Zhao": "https://viterbi-web.usc.edu/~yzhao010/",
         "Prof. Xiyang Hu": "https://xiyanghu.github.io/",
         "Prof. Xiang Yan": "https://jacobyan0.github.io/",
-        "Prof. Meng Xia": "https://www.xiameng.org/",
     },
 }
 
@@ -33,7 +31,7 @@ NEWS = [
     ("Dec 2026", 'I will be attending <b>NeurIPS 2026</b> in Atlanta from December 9 to 13. Feel free to reach out if you’d like to meet up!', ["Conference"], True),   # True = highlighted row
     ("Sep 2026", 'Our IEEE VIS 2026 paper “Made to Feel” received the <b>Best Paper Award</b>! 🏆', ["Best Paper · Top 1%"]),
     ("Sep 2026", 'Our EMNLP 2026 paper “Do Vision Language Models Understand Human Engagement in Games?” was selected for an <b>oral presentation</b>. 🎤', ["Oral Presentation · Top 2.6%"]),
-    ("Aug 2026", 'Started my Ph.D. in Computer Science at <b>Texas A&amp;M University</b>, advised by <a href="https://www.xiameng.org/">Prof. Meng Xia</a>. Howdy, College Station! 🎉', ["Milestone"]),
+    ("Aug 2026", 'Started my Ph.D. in Computer Science at <b>Texas A&amp;M University</b>. Howdy, College Station! 🎉', ["Milestone"]),
     ("Aug 2026", 'Our paper “Do Vision Language Models Understand Human Engagement in Games?” has been accepted to <b>EMNLP 2026</b>! See our <a href="https://arxiv.org/abs/2603.18480">preprint</a>.', ["Paper"]),
     ("Aug 2026", 'Our new paper “Physics-Preserving Latent Compression” has been accepted to <b>ICDM 2026</b>! It’s a physics-preserving latent compressor for 3D turbulence with zero-shot resolution transfer. See our <a href="https://arxiv.org/abs/2606.21781">preprint</a>.', ["Paper"]),
     ("Jun 2026", 'Presented <a href="#pub-streetdesignai">StreetDesignAI</a> at <b>DIS 2026</b> in Singapore.', ["Conference"]),
@@ -285,14 +283,14 @@ DESIGN_SECTIONS = [
 SCHOLAR = {"citations": 153, "h_index": 7, "i10_index": 6, "as_of": "Sep 2026"}
 
 # ---------------------------------------------------------------- BACKGROUND
-# Sources: LinkedIn (via search snippets / alphaXiv mirror), DreamLab people page, Jason Ding's site.
+# Sources: LinkedIn (via search snippets / alphaXiv mirror), Jason Ding's site.
 # TODO(Zoe): verify months, and add your undergraduate degree (not found publicly).
 EDUCATION = [
-    {"when": "2026 –", "what": "Ph.D., Computer Science", "where": "Texas A&M University · advisor: Prof. Meng Xia"},
+    {"when": "2026 –", "what": "Ph.D., Computer Science", "where": "Texas A&M University"},
     {"when": "2024 – 2026", "what": "M.S., Human-Computer Interaction", "where": "University of Maryland, College Park"},
 ]
 RESEARCH = [
-    {"when": "2026 – present", "what": "Research Assistant", "where": "Texas A&M University · Dream Lab · Prof. Meng Xia"},
+    {"when": "2026 – present", "what": "Research Assistant", "where": "Texas A&M University"},
     {"when": "2025 – 2026", "what": "Research Assistant", "where": "University of Southern California · FORTIS Lab · Prof. Yue Zhao"},
     {"when": "2025 – 2026", "what": "Research Assistant", "where": "Arizona State University · GLAD Lab · Prof. Xiyang Hu"},
     {"when": "2025 – 2026", "what": "Research Assistant", "where": "University of Florida · Just & Green Transportation Lab · Prof. Xiang Yan"},
