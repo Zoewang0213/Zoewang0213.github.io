@@ -360,6 +360,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .personal-list li { grid-template-columns: 150px 1fr; }
 .personal-list .what { font-weight: 400; color: var(--fg-2); }
 .personal-text { margin: 0; padding-top: 12px; color: var(--fg-2); line-height: 1.7; }
+.personal-text a { font-weight: 600; color: var(--fg); }
 .service .what { line-height: 1.8; }
 .service .badge { vertical-align: 1px; }
 .timeline li:last-child { border-bottom: 0; }
