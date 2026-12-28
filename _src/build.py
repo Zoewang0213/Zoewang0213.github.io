@@ -275,11 +275,10 @@ def build_index():
         </div>'''
     personal = ""
     if getattr(D, "PERSONAL", None):
-        items = "".join(f'<li><span class="when">{E(k)}</span><span class="what">{v}</span></li>' for k, v in D.PERSONAL)
         personal = f'''
         <div class="personal">
           <h3>Beyond research</h3>
-          <ul class="timeline personal-list">{items}</ul>
+          <p class="personal-text">{D.PERSONAL}</p>
         </div>'''
     if getattr(D, "EDUCATION", None) or getattr(D, "EXPERIENCE", None):
         def tl(items):

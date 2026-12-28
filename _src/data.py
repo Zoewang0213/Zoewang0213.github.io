@@ -330,9 +330,10 @@ CF_ANALYTICS_TOKEN = "7dd83ec796f2459d838b6e9bcfa32165"
 STATCOUNTER = {"project": 13359092, "security": "bf1b72c9"}
 
 # ---------------------------------------------------------------- PERSONAL
-# Short "beyond research" lines shown under Background. Plain text or HTML.
-PERSONAL = [
-    ("Music", "Daft Punk and Kanye West, on repeat."),
-    ("Cat", '<a href="assets/img/dumpling/dumpling-01.jpg" data-cat aria-haspopup="dialog">包子 (Dumpling)</a>, a Siamese cat who supervises my writing.'),
-    ("Games", "Hollow Knight, Celeste and Cuphead."),
-]
+# "Beyond research" paragraph shown under Background. HTML.
+PERSONAL = (
+    'Outside of research, I have a Siamese cat named '
+    '<a href="assets/img/dumpling/dumpling-01.jpg" data-cat aria-haspopup="dialog">包子 (Dumpling)</a>, '
+    'who supervises my writing. My favorite artists are Daft Punk and Kanye West, '
+    'and my favorite games are Hollow Knight, Celeste and Cuphead.'
+)

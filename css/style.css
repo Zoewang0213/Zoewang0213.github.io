@@ -90,7 +90,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
 
 /* Text links: a thin accent line, and a highlighter fill that sweeps up on hover */
-.prose a, .hero-sub a, .news-text a, .pub-authors a, .footer a:not(.to-top), .u-link, .themes .theme-papers a, .personal-list a {
+.prose a, .hero-sub a, .news-text a, .pub-authors a, .footer a:not(.to-top), .u-link, .themes .theme-papers a, .personal-list a, .personal-text a {
   text-decoration: none;
   color: inherit;
   background-image: linear-gradient(var(--hl-line), var(--hl-line)), linear-gradient(var(--hl), var(--hl));
@@ -102,7 +102,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   border-radius: 2px;
   transition: background-size var(--t-med) var(--ease), color var(--t-fast) var(--ease);
 }
-.prose a:hover, .hero-sub a:hover, .news-text a:hover, .pub-authors a:hover, .footer a:not(.to-top):hover, .u-link:hover, .themes .theme-papers a:hover, .personal-list a:hover {
+.prose a:hover, .hero-sub a:hover, .news-text a:hover, .pub-authors a:hover, .footer a:not(.to-top):hover, .u-link:hover, .themes .theme-papers a:hover, .personal-list a:hover, .personal-text a:hover {
   background-size: 100% 0.1em, 100% 100%;
   color: var(--fg);
 }
@@ -359,6 +359,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .personal h3 { font-size: var(--fs-sm); font-weight: 500; color: var(--muted); margin-bottom: 6px; }
 .personal-list li { grid-template-columns: 150px 1fr; }
 .personal-list .what { font-weight: 400; color: var(--fg-2); }
+.personal-text { margin: 0; padding-top: 12px; color: var(--fg-2); line-height: 1.7; }
 .service .what { line-height: 1.8; }
 .service .badge { vertical-align: 1px; }
 .timeline li:last-child { border-bottom: 0; }
