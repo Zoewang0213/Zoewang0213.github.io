@@ -335,5 +335,5 @@ PERSONAL = (
     'Outside of research, I have a Siamese cat named '
     '<a href="assets/img/dumpling/dumpling-01.jpg" data-cat aria-haspopup="dialog">包子 (Dumpling)</a>, '
     'who supervises my writing. My favorite artists are Daft Punk and Kanye West, '
-    'and my favorite games are Hollow Knight, Celeste and Cuphead.'
+    'and I love playing Hollow Knight, Celeste and Cuphead.'
 )
