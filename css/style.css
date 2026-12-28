@@ -90,7 +90,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
 
 /* Text links: a thin accent line, and a highlighter fill that sweeps up on hover */
-.prose a, .hero-sub a, .news-text a, .pub-authors a, .footer a:not(.to-top), .u-link, .themes .theme-papers a, .personal-list a, .personal-text a {
+.prose a, .hero-sub a, .news-text a, .pub-authors a, .footer a:not(.to-top), .u-link, .themes .theme-papers a, .personal-list a, .personal-text a, .timeline .org a {
   text-decoration: none;
   color: inherit;
   background-image: linear-gradient(var(--hl-line), var(--hl-line)), linear-gradient(var(--hl), var(--hl));
@@ -102,7 +102,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   border-radius: 2px;
   transition: background-size var(--t-med) var(--ease), color var(--t-fast) var(--ease);
 }
-.prose a:hover, .hero-sub a:hover, .news-text a:hover, .pub-authors a:hover, .footer a:not(.to-top):hover, .u-link:hover, .themes .theme-papers a:hover, .personal-list a:hover, .personal-text a:hover {
+.prose a:hover, .hero-sub a:hover, .news-text a:hover, .pub-authors a:hover, .footer a:not(.to-top):hover, .u-link:hover, .themes .theme-papers a:hover, .personal-list a:hover, .personal-text a:hover, .timeline .org a:hover {
   background-size: 100% 0.1em, 100% 100%;
   color: var(--fg);
 }
@@ -366,6 +366,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .timeline .when { font-size: var(--fs-sm); color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
 .timeline .what { display: block; font-weight: 500; }
 .timeline .where { display: block; font-size: var(--fs-sm); color: var(--muted); margin-top: 2px; }
+/* Background rows: school / company on top, position below */
+.timeline .org { display: block; font-weight: 500; }
+.timeline .role { display: block; font-size: var(--fs-sm); color: var(--muted); margin-top: 2px; }
 @media (max-width: 960px) { .bg-grid-3 { grid-template-columns: 1fr; } .bg-grid-3 .timeline li { grid-template-columns: 150px 1fr; } }
 @media (max-width: 720px) { .bg-grid { grid-template-columns: 1fr; } }
 

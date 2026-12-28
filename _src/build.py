@@ -281,16 +281,24 @@ def build_index():
           <p class="personal-text">{D.PERSONAL}</p>
         </div>'''
     if getattr(D, "EDUCATION", None) or getattr(D, "EXPERIENCE", None):
+        def link_part(part):
+            # "Prof. A & Dr. B" -> each person linked; company names linked from PROFILE["orgs"]
+            if " & " in part and all(n in D.PROFILE["people"] for n in part.split(" & ")):
+                return " &amp; ".join(people_link(n) for n in part.split(" & "))
+            if part in D.PROFILE["people"]:
+                return people_link(part)
+            url = D.PROFILE.get("orgs", {}).get(part)
+            return f'<a href="{E(url)}">{E(part)}</a>' if url else E(part)
         def tl(items):
             return "".join(
-                f'<li><span class="when">{E(i["when"])}</span><span><span class="what">{E(i["what"])}</span><span class="where">{E(i["where"])}</span></span></li>'
+                f'<li><span class="when">{E(i["when"])}</span><span><span class="org">{" · ".join(link_part(x) for x in i["where"].split(" · "))}</span><span class="role">{E(i["what"])}</span></span></li>'
                 for i in items)
         bg = f'''
     <section class="section" id="background" aria-labelledby="background-h">
       <div class="wrap">
         <div class="section-head"><h2 id="background-h">Background</h2></div>
         <div class="bg-grid">
-          <div class="bg-col"><h3>Research assistant</h3><ul class="timeline">{tl(getattr(D, "RESEARCH", []))}</ul></div>
+          <div class="bg-col"><h3>Research experience</h3><ul class="timeline">{tl(getattr(D, "RESEARCH", []))}</ul></div>
           <div class="bg-col"><h3>Industry experience</h3><ul class="timeline">{tl(D.EXPERIENCE)}</ul></div>
         </div>{service}{teaching}{personal}
       </div>

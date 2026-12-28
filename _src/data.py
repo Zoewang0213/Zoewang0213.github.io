@@ -23,6 +23,13 @@ PROFILE = {
         "Prof. Xiyang Hu": "https://xiyanghu.github.io/",
         "Prof. Xiang Yan": "https://jacobyan0.github.io/",
     },
+    # Company sites, linked in the Industry experience list
+    "orgs": {
+        "bilibili": "https://www.bilibili.com/",
+        "BMW Group": "https://www.bmwgroup.com/en.html",
+        "Publicis Sapient": "https://www.publicissapient.com/",
+        "NIO": "https://www.nio.com/",
+    },
 }
 
 # ---------------------------------------------------------------- NEWS
