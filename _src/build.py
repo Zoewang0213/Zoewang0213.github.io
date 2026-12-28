@@ -16,6 +16,12 @@ except FileNotFoundError:
     print("warning: image_dims.json not found; design images fall back to 4:3 (run _src/update_dims.py)", file=sys.stderr)
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+
+def asset_ver(rel):
+    # Short content hash appended as ?v=... so browsers fetch fresh CSS/JS after every change
+    import hashlib
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", rel), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
 SITE_URL = os.environ.get("SITE_URL", "https://www.zoe-wang.com").rstrip("/")
 UPDATED = datetime.date.today().strftime("%b %Y")
 E = html.escape
@@ -154,7 +160,7 @@ def head(title, desc, path="", extra_meta="", base="", canonical=True):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{base}css/style.css">
+  <link rel="stylesheet" href="{base}css/style.css?v={asset_ver('css/style.css')}">
   <script>document.documentElement.classList.add('js');</script>{analytics}
   <noscript><style>.pub[hidden]{{display:flex!important}}.news-item[hidden]{{display:grid!important}}.tabs,.more-row,[data-filter-status]{{display:none!important}}</style></noscript>{extra_meta}
 </head>
@@ -213,7 +219,7 @@ def footer(base=""):
       <p><a class="to-top" href="#top">Back to top {ICONS["up"]}</a></p>
     </div>
   </footer>
-  <script src="{base}js/main.js" defer></script>{statcounter_html()}
+  <script src="{base}js/main.js?v={asset_ver('js/main.js')}" defer></script>{statcounter_html()}
 </body>
 </html>
 '''
